@@ -403,6 +403,27 @@ slang_group('resource-tabs', function (): void {
         slang_assert_contains('tpSettings.addTabPage', slang_read('docs/en/resource-bridge.md'), 'Resource bridge docs must document the TabPane boundary.');
         slang_assert_contains('window.sLangResourceTabs', slang_read('docs/en/resource-bridge.md'), 'Resource bridge docs must document the sLang resource adapter.');
     });
+
+    slang_test('resource Settings keeps compact controls with their help icons', function (): void {
+        $settings = slang_read('views/resourceSettingsTab.blade.php');
+        $tabs = slang_read('views/tabs.blade.php');
+
+        // One step button on each side of the input, with the manager theme's icons (3.6 loads no Font Awesome).
+        slang_assert((bool) preg_match('/data-slang-step="-1".*?<\/button>\s*<input id="menuindex" name="menuindex"[^>]*maxlength="5"[^>]*>\s*<button[^>]*data-slang-step="1"/s', $settings), 'Menu index must sit between its decrease and increase buttons.');
+        slang_assert(!str_contains($settings, 'fa fa-angle-'), 'Menu index buttons must use the theme icons, not bare Font Awesome classes.');
+        slang_assert_contains("\$_style['icon_angle_left']", $settings, 'Menu index decrease button must use the theme icon.');
+        slang_assert_contains('.slang-menuindex input[name="menuindex"] {width:calc(5ch + 1rem);', $tabs, 'Menu index input must be about five digits wide.');
+        slang_assert_contains('text-align:center;', $tabs, 'Menu index input must be centered.');
+        // A help icon wraps with the label's last word, never alone onto the next line.
+        slang_assert(!preg_match('/<\/label>\s+<i class="\{\{\s*\$_style\[.icon_question_circle.\]/', $settings), 'Help icons must be joined to their label with a no-break space.');
+        slang_assert_contains('</label><span class="slang-help">&nbsp;<i class=', $settings, 'Help icons must follow their label after a no-break space.');
+        // Chrome breaks before an inline-block even after a no-break space: nothing may break inside the pair.
+        slang_assert_contains('.slang-resource-tab-page .slang-help {white-space:nowrap;}', $tabs, 'The no-break space and its help icon must not be split.');
+        slang_assert_contains('.slang-resource-tab-page .col-auto > label {display:inline;}', $tabs, 'Labels must flow inline so the no-break space keeps the icon with the last word.');
+        slang_assert_contains('.slang-resource-tab-page select.form-control {width:auto;max-width:100%;}', $tabs, 'Resource dropdowns must be as wide as their content.');
+        slang_assert_contains('margin-left:2px;padding:0.25rem calc(0.25rem - 1px);', $tabs, 'Language badges must sit 2px after the tab title with narrower side padding.');
+        slang_assert(!str_contains(slang_read('views/resourceGeneralTab.blade.php'), ") <span class=\"badge"), 'The badge gap must come from its margin, not a collapsible space.');
+    });
 });
 
 final class SlangHtmlStringStub

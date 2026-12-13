@@ -8,7 +8,7 @@
                         @if(evo()->hasPermission('edit_template'))<br/><small class="text-muted">[*{{$row['name']}}*]</small>@endif
                         @if(substr(($tvPBV??''), 0, 8) == '@INHERIT')<br/><small class="comment inherited">({{$_lang['tmplvars_inherited']}})</small>@endif
                     </label>
-                    @if(!empty($row['description']))<i class="{{$_style["icon_question_circle"]}}" data-tooltip="{{$row['description']}}"></i>@endif
+                    @if(!empty($row['description']))<span class="slang-help">&nbsp;<i class="{{$_style["icon_question_circle"]}}" data-tooltip="{{$row['description']}}"></i></span>@endif
                 </div>
             @endif
             <div class="col">

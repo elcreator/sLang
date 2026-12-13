@@ -15,7 +15,7 @@
     @foreach(sLang::langConfig() as $lang)
         @if(!empty($templateVariablesTab[$lang]))
             <div class="tab-page slang-resource-tab-page slang-resource-tv-surface" id="templateVariables_{{$lang}}" data-slang-tv-surface="{{$lang}}">
-                <h2 class="tab">@lang('global.settings_templvars') <span class="badge bg-seigerit slang-lang-badge">{{$lang}}</span></h2>
+                <h2 class="tab">@lang('global.settings_templvars')<span class="badge bg-seigerit slang-lang-badge">{{$lang}}</span></h2>
                 <script>tpSettings.addTabPage(document.getElementById("templateVariables_{{$lang}}"));</script>
 
                 <div class="row form-row" data-slang-tv-wrapper="{{$lang}}">

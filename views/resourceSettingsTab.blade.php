@@ -7,8 +7,7 @@
         <div class="row-col col-lg-6 col-md-6 col-12">
             <div class="row form-row">
                 <div class="col-auto col-title">
-                    <label for="template" class="warning">@lang('global.page_data_template')</label>
-                    <i class="{{$_style["icon_question_circle"]}}" data-tooltip="@lang('global.page_data_template_help')"></i>
+                    <label for="template" class="warning">@lang('global.page_data_template')</label><span class="slang-help">&nbsp;<i class="{{$_style["icon_question_circle"]}}" data-tooltip="@lang('global.page_data_template_help')"></i></span>
                 </div>
                 <div class="col">
                     <select id="template" name="template" class="form-control" data-slang-resource-action="template-warning">
@@ -49,8 +48,7 @@
             </div>
             <div class="row form-row">
                 <div class="col-auto col-title">
-                    <label for="parent" class="warning">@lang('global.resource_parent')</label>
-                    <i class="{{$_style["icon_question_circle"]}}" data-tooltip="@lang('global.resource_parent_help')"></i>
+                    <label for="parent" class="warning">@lang('global.resource_parent')</label><span class="slang-help">&nbsp;<i class="{{$_style["icon_question_circle"]}}" data-tooltip="@lang('global.resource_parent_help')"></i></span>
                 </div>
                 <div class="col">
                     <div>
@@ -93,8 +91,7 @@
             </div>
             <div class="row form-row form-row-checkbox">
                 <div class="col-auto col-title">
-                    <label for="publishedcheck" class="warning">@lang('global.resource_opt_published')</label>
-                    <i class="{{$_style["icon_question_circle"]}}" data-tooltip="@lang('global.resource_opt_published_help')"></i>
+                    <label for="publishedcheck" class="warning">@lang('global.resource_opt_published')</label><span class="slang-help">&nbsp;<i class="{{$_style["icon_question_circle"]}}" data-tooltip="@lang('global.resource_opt_published_help')"></i></span>
                 </div>
                 <div class="col">
                     <input {!!$mx_can_pub!!}name="publishedcheck" type="checkbox" class="form-checkbox form-control" {!!(isset($content['published']) && $content['published'] == 1) || (!isset($content['published']) && evo()->getConfig('publish_default')) ? "checked" : ''!!} data-slang-dirty="1" data-slang-change-state="published" />
@@ -104,8 +101,7 @@
             {{-- Menu --}}
             <div class="row form-row form-row-checkbox">
                 <div class="col-auto col-title">
-                    <label for="menu_main" class="warning">@lang('sLang::global.menu_main')</label>
-                    <i class="{{$_style["icon_question_circle"]}}" data-tooltip="@lang('sLang::global.menu_main_help')"></i>
+                    <label for="menu_main" class="warning">@lang('sLang::global.menu_main')</label><span class="slang-help">&nbsp;<i class="{{$_style["icon_question_circle"]}}" data-tooltip="@lang('sLang::global.menu_main_help')"></i></span>
                 </div>
                 <div class="col">
                     <label class="checkbox">
@@ -116,8 +112,7 @@
             </div>
             <div class="row form-row form-row-checkbox">
                 <div class="col-auto col-title">
-                    <label for="menu_footer" class="warning">@lang('sLang::global.menu_footer')</label>
-                    <i class="{{$_style["icon_question_circle"]}}" data-tooltip="@lang('sLang::global.menu_footer_help')"></i>
+                    <label for="menu_footer" class="warning">@lang('sLang::global.menu_footer')</label><span class="slang-help">&nbsp;<i class="{{$_style["icon_question_circle"]}}" data-tooltip="@lang('sLang::global.menu_footer_help')"></i></span>
                 </div>
                 <div class="col">
                     <label class="checkbox">
@@ -129,8 +124,7 @@
             {{-- Menu --}}
             <div class="row form-row form-row-checkbox">
                 <div class="col-auto col-title-auto">
-                    <label for="alias_visiblecheck" class="warning">@lang('global.resource_opt_alvisibled')</label>
-                    <i class="{{$_style["icon_question_circle"]}}" data-tooltip="@lang('global.resource_opt_alvisibled_help')"></i>
+                    <label for="alias_visiblecheck" class="warning">@lang('global.resource_opt_alvisibled')</label><span class="slang-help">&nbsp;<i class="{{$_style["icon_question_circle"]}}" data-tooltip="@lang('global.resource_opt_alvisibled_help')"></i></span>
                 </div>
                 <div class="col">
                     <input name="alias_visible_check" type="checkbox" class="form-checkbox form-control" {{((!isset($content['alias_visible']) || $content['alias_visible'] == 1) ? "checked" : '')}} data-slang-dirty="1" data-slang-change-state="alias_visible" />
@@ -139,8 +133,7 @@
             </div>
             <div class="row form-row form-row-checkbox">
                 <div class="col-auto col-title-auto">
-                    <label for="searchablecheck" class="warning">@lang('global.page_data_searchable')</label>
-                    <i class="{{$_style["icon_question_circle"]}}" data-tooltip="@lang('global.page_data_searchable_help')"></i>
+                    <label for="searchablecheck" class="warning">@lang('global.page_data_searchable')</label><span class="slang-help">&nbsp;<i class="{{$_style["icon_question_circle"]}}" data-tooltip="@lang('global.page_data_searchable_help')"></i></span>
                 </div>
                 <div class="col">
                     <input name="searchablecheck" type="checkbox" class="form-checkbox form-control" {{(isset($content['searchable']) && $content['searchable'] == 1) || (!isset($content['searchable']) && evo()->getConfig('search_default')) ? "checked" : ''}} data-slang-change-state="searchable" />
@@ -149,8 +142,7 @@
             </div>
             <div class="row form-row form-row-checkbox">
                 <div class="col-auto col-title-auto">
-                    <label for="richtextcheck" class="warning">@lang('global.resource_opt_richtext')</label>
-                    <i class="{{$_style["icon_question_circle"]}}" data-tooltip="@lang('global.resource_opt_richtext_help')"></i>
+                    <label for="richtextcheck" class="warning">@lang('global.resource_opt_richtext')</label><span class="slang-help">&nbsp;<i class="{{$_style["icon_question_circle"]}}" data-tooltip="@lang('global.resource_opt_richtext_help')"></i></span>
                 </div>
                 <div class="col">
                     <input name="richtextcheck" type="checkbox" class="form-checkbox form-control" {{(empty($content['richtext']) && evo()->getManagerApi()->action == '27' ? '' : "checked")}} data-slang-change-state="richtext" />
@@ -159,8 +151,7 @@
             </div>
             <div class="row form-row form-row-checkbox">
                 <div class="col-auto col-title-auto">
-                    <label for="isfoldercheck" class="warning">@lang('global.resource_opt_folder')</label>
-                    <i class="{{$_style["icon_question_circle"]}}" data-tooltip="@lang('global.resource_opt_folder_help')"></i>
+                    <label for="isfoldercheck" class="warning">@lang('global.resource_opt_folder')</label><span class="slang-help">&nbsp;<i class="{{$_style["icon_question_circle"]}}" data-tooltip="@lang('global.resource_opt_folder_help')"></i></span>
                 </div>
                 <div class="col">
                     <input name="isfoldercheck" type="checkbox" class="form-checkbox form-control" {{((!empty($content['isfolder']) || evo()->getManagerApi()->action == '85') ? "checked" : '')}} data-slang-change-state="isfolder" />
@@ -169,8 +160,7 @@
             </div>
             <div class="row form-row form-row-checkbox">
                 <div class="col-auto col-title-auto">
-                    <label for="hide_from_treecheck" class="warning">@lang('global.track_visitors_title')</label>
-                    <i class="{{$_style["icon_question_circle"]}}" data-tooltip="@lang('global.resource_opt_trackvisit_help')"></i>
+                    <label for="hide_from_treecheck" class="warning">@lang('global.track_visitors_title')</label><span class="slang-help">&nbsp;<i class="{{$_style["icon_question_circle"]}}" data-tooltip="@lang('global.resource_opt_trackvisit_help')"></i></span>
                 </div>
                 <div class="col">
                     <input name="hide_from_treecheck" type="checkbox" class="form-checkbox form-control" {!! empty($content['hide_from_tree']) ? 'checked="checked"' : '' !!} data-slang-change-state="hide_from_tree" />
@@ -179,8 +169,7 @@
             </div>
             <div class="row form-row form-row-checkbox">
                 <div class="col-auto col-title">
-                    <label for="cacheablecheck" class="warning">@lang('global.page_data_cacheable')</label>
-                    <i class="{{$_style["icon_question_circle"]}}" data-tooltip="@lang('global.page_data_cacheable_help')"></i>
+                    <label for="cacheablecheck" class="warning">@lang('global.page_data_cacheable')</label><span class="slang-help">&nbsp;<i class="{{$_style["icon_question_circle"]}}" data-tooltip="@lang('global.page_data_cacheable_help')"></i></span>
                 </div>
                 <div class="col">
                     <input name="cacheablecheck" type="checkbox" class="form-checkbox form-control" {{((isset($content['cacheable']) && $content['cacheable'] == 1) || (!isset($content['cacheable']) && evo()->getConfig('cache_default')) ? "checked" : '')}} data-slang-change-state="cacheable" />
@@ -189,8 +178,7 @@
             </div>
             <div class="row form-row form-row-checkbox">
                 <div class="col-auto col-title">
-                    <label for="syncsitecheck" class="warning">@lang('global.resource_opt_emptycache')</label>
-                    <i class="{{$_style["icon_question_circle"]}}" data-tooltip="@lang('global.resource_opt_emptycache_help')"></i>
+                    <label for="syncsitecheck" class="warning">@lang('global.resource_opt_emptycache')</label><span class="slang-help">&nbsp;<i class="{{$_style["icon_question_circle"]}}" data-tooltip="@lang('global.resource_opt_emptycache_help')"></i></span>
                 </div>
                 <div class="col">
                     <input id="syncsitecheck" name="syncsitecheck" type="checkbox" class="form-checkbox form-control" {{((isset($content['syncsitecheck']) && $content['syncsitecheck'] == 1) || (!isset($content['syncsitecheck']) && evo()->getConfig('cache_default')) ? "checked" : '')}} data-slang-change-state="syncsitecheck" />
@@ -201,8 +189,7 @@
         <div class="row-col col-lg-6 col-md-6 col-12">
             <div class="row form-row">
                 <div class="col-auto col-title">
-                    <label for="alias" class="warning">@lang('global.resource_alias')</label>
-                    <i class="{{$_style["icon_question_circle"]}}" data-tooltip="@lang('global.resource_alias_help')"></i>
+                    <label for="alias" class="warning">@lang('global.resource_alias')</label><span class="slang-help">&nbsp;<i class="{{$_style["icon_question_circle"]}}" data-tooltip="@lang('global.resource_alias_help')"></i></span>
                 </div>
                 <div class="col">
                     <input name="alias" type="text" maxlength="255" value="{{stripslashes(get_by_key($content, 'alias', '', 'is_scalar'))}}" class="form-control" data-slang-dirty="1" />
@@ -210,8 +197,7 @@
             </div>
             <div class="row form-row">
                 <div class="col-auto col-title-auto">
-                    <label for="link_attributes" class="warning">@lang('global.link_attributes')</label>
-                    <i class="{{$_style["icon_question_circle"]}}" data-tooltip="@lang('global.link_attributes_help')"></i>
+                    <label for="link_attributes" class="warning">@lang('global.link_attributes')</label><span class="slang-help">&nbsp;<i class="{{$_style["icon_question_circle"]}}" data-tooltip="@lang('global.link_attributes_help')"></i></span>
                 </div>
                 <div class="col">
                     <input name="link_attributes" type="text" maxlength="255" value="{{evo()->getPhpCompat()->htmlspecialchars(stripslashes(get_by_key($content, 'link_attributes', '', 'is_scalar')))}}" class="form-control" data-slang-dirty="1" />
@@ -219,21 +205,19 @@
             </div>
             <div class="row form-row">
                 <div class="col-auto col-title-auto">
-                    <label for="menuindex" class="warning">@lang('global.resource_opt_menu_index')</label>
-                    <i class="{{$_style["icon_question_circle"]}}" data-tooltip="@lang('global.resource_opt_menu_index_help')"></i>
+                    <label for="menuindex" class="warning">@lang('global.resource_opt_menu_index')</label><span class="slang-help">&nbsp;<i class="{{$_style["icon_question_circle"]}}" data-tooltip="@lang('global.resource_opt_menu_index_help')"></i></span>
                 </div>
-                <div class="input-group col">
-                    <div class="input-group-prepend">
-                        <button type="button" class="evo-ui-btn evo-ui-btn--icon" data-slang-resource-action="menuindex-step" data-slang-step="-1" title="@lang('global.resource_opt_menu_index')" aria-label="@lang('global.resource_opt_menu_index')"><i class="fa fa-angle-left"></i></button>
-                        <button type="button" class="evo-ui-btn evo-ui-btn--icon" data-slang-resource-action="menuindex-step" data-slang-step="1" title="@lang('global.resource_opt_menu_index')" aria-label="@lang('global.resource_opt_menu_index')"><i class="fa fa-angle-right"></i></button>
+                <div class="col">
+                    <div class="slang-menuindex">
+                        <button type="button" class="evo-ui-btn evo-ui-btn--icon" data-slang-resource-action="menuindex-step" data-slang-step="-1" title="@lang('global.resource_opt_menu_index') -1" aria-label="@lang('global.resource_opt_menu_index') -1"><i class="{{$_style['icon_angle_left']}}"></i></button>
+                        <input id="menuindex" name="menuindex" type="text" inputmode="numeric" maxlength="5" value="{{$content['menuindex']}}" class="form-control" data-slang-dirty="1" />
+                        <button type="button" class="evo-ui-btn evo-ui-btn--icon" data-slang-resource-action="menuindex-step" data-slang-step="1" title="@lang('global.resource_opt_menu_index') +1" aria-label="@lang('global.resource_opt_menu_index') +1"><i class="{{$_style['icon_angle_right']}}"></i></button>
                     </div>
-                    <input name="menuindex" type="text" maxlength="6" value="{{$content['menuindex']}}" class="form-control" data-slang-dirty="1" />
                 </div>
             </div>
             <div class="row form-row form-row-checkbox">
                 <div class="col-auto col-title-auto">
-                    <label for="hidemenucheck" class="warning">@lang('global.resource_opt_show_menu')</label>
-                    <i class="{{$_style["icon_question_circle"]}}" data-tooltip="@lang('global.resource_opt_show_menu_help')"></i>
+                    <label for="hidemenucheck" class="warning">@lang('global.resource_opt_show_menu')</label><span class="slang-help">&nbsp;<i class="{{$_style["icon_question_circle"]}}" data-tooltip="@lang('global.resource_opt_show_menu_help')"></i></span>
                 </div>
                 <div class="col">
                     <input name="hidemenucheck" type="checkbox" class="form-checkbox form-control" {{(empty($content['hidemenu']) ? 'checked="checked"' : '')}} data-slang-change-state="hidemenu" />
@@ -242,8 +226,7 @@
             </div>
             <div class="row form-row form-row-date">
                 <div class="col-auto col-title-auto">
-                    <label for="pub_date" class="warning">@lang('global.page_data_publishdate')</label>
-                    <i class="{{$_style["icon_question_circle"]}}" data-tooltip="@lang('global.page_data_publishdate_help')"></i>
+                    <label for="pub_date" class="warning">@lang('global.page_data_publishdate')</label><span class="slang-help">&nbsp;<i class="{{$_style["icon_question_circle"]}}" data-tooltip="@lang('global.page_data_publishdate_help')"></i></span>
                 </div>
                 <div class="col">
                     <input id="pub_date" type="text" {!!$mx_can_pub!!}name="pub_date" class="form-control DatePicker unstyled" value="{{((int)get_by_key($content, 'pub_date', 0, 'is_scalar') === 0 || !isset($content['pub_date']) ? '' : evo()->toDateFormat($content['pub_date']))}}" data-slang-dirty="1" placeholder="{{evo()->getConfig('datetime_format')}} HH:MM:SS" autocomplete="off"/>
@@ -256,8 +239,7 @@
             </div>
             <div class="row form-row form-row-date">
                 <div class="col-auto col-title-auto">
-                    <label for="unpub_date" class="warning">@lang('global.page_data_unpublishdate')</label>
-                    <i class="{{$_style["icon_question_circle"]}}" data-tooltip="@lang('global.page_data_unpublishdate_help')"></i>
+                    <label for="unpub_date" class="warning">@lang('global.page_data_unpublishdate')</label><span class="slang-help">&nbsp;<i class="{{$_style["icon_question_circle"]}}" data-tooltip="@lang('global.page_data_unpublishdate_help')"></i></span>
                 </div>
                 <div class="col">
                     <input type="text" id="unpub_date" {!!$mx_can_pub!!}name="unpub_date" class="form-control DatePicker unstyled" value="{{((int)get_by_key($content, 'unpub_date', 0, 'is_scalar') === 0 || !isset($content['unpub_date']) ? '' : evo()->toDateFormat($content['unpub_date']))}}" data-slang-dirty="1" placeholder="{{evo()->getConfig('datetime_format')}} HH:MM:SS" autocomplete="off" />
@@ -271,8 +253,7 @@
             @if($_SESSION['mgrRole'] == 1 || evo()->getManagerApi()->action != '27' || $_SESSION['mgrInternalKey'] == $content['createdby'] || evo()->hasPermission('change_resourcetype'))
                 <div class="row form-row">
                     <div class="col-auto col-title">
-                        <label for="type" class="warning">@lang('global.resource_type')</label>
-                        <i class="{{$_style["icon_question_circle"]}}" data-tooltip="@lang('global.resource_type_message')"></i>
+                        <label for="type" class="warning">@lang('global.resource_type')</label><span class="slang-help">&nbsp;<i class="{{$_style["icon_question_circle"]}}" data-tooltip="@lang('global.resource_type_message')"></i></span>
                     </div>
                     <div class="col">
                         <select id="type" class="form-control" name="type" data-slang-dirty="1">
@@ -283,8 +264,7 @@
                 </div>
                 <div class="row form-row">
                     <div class="col-auto col-title">
-                        <label for="contentType" class="warning">@lang('global.page_data_contentType')</label>
-                        <i class="{{$_style["icon_question_circle"]}}" data-tooltip="@lang('global.page_data_contentType_help')"></i>
+                        <label for="contentType" class="warning">@lang('global.page_data_contentType')</label><span class="slang-help">&nbsp;<i class="{{$_style["icon_question_circle"]}}" data-tooltip="@lang('global.page_data_contentType_help')"></i></span>
                     </div>
                     <div class="col">
                         @php($custom_content_type = evo()->getConfig('custom_contenttype', 'text/html,text/plain,text/xml'))
@@ -298,8 +278,7 @@
                 </div>
                 <div class="row form-row">
                     <div class="col-auto col-title-auto">
-                        <label for="content_dispo" class="warning">@lang('global.resource_opt_contentdispo')</label>
-                        <i class="{{$_style["icon_question_circle"]}}" data-tooltip="@lang('global.resource_opt_contentdispo_help')"></i>
+                        <label for="content_dispo" class="warning">@lang('global.resource_opt_contentdispo')</label><span class="slang-help">&nbsp;<i class="{{$_style["icon_question_circle"]}}" data-tooltip="@lang('global.resource_opt_contentdispo_help')"></i></span>
                     </div>
                     <div class="col">
                         <select id="content_dispo" class="form-control" name="content_dispo" data-slang-dirty="1">

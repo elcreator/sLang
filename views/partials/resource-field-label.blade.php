@@ -6,8 +6,5 @@
 ])
 
 <div class="col-auto {{ $width }}">
-    <label for="{{ $for }}" class="warning">{{ $label }}</label>
-    @if($help)
-        <i class="{{ $_style['icon_question_circle'] }}" data-tooltip="{{ $help }}"></i>
-    @endif
+    <label for="{{ $for }}" class="warning">{{ $label }}</label>@if($help)<span class="slang-help">&nbsp;<i class="{{ $_style['icon_question_circle'] }}" data-tooltip="{{ $help }}"></i></span>@endif
 </div>

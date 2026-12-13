@@ -18,7 +18,11 @@
 
 <style>
     .slang-resource-tab-page input[type=checkbox], .slang-resource-tab-page input[type=radio] {padding:0.5em;}
-    .slang-resource-tab-page input[name="menuindex"] {padding:0.5em;text-align:left;}
+    .slang-resource-tab-page .slang-menuindex {display:inline-flex;align-items:stretch;}
+    .slang-resource-tab-page .slang-menuindex input[name="menuindex"] {width:calc(5ch + 1rem);flex:0 0 auto;padding:0.5em 0.5rem;text-align:center;border-radius:0;margin:0 -1px;position:relative;}
+    .slang-resource-tab-page .slang-menuindex input[name="menuindex"]:focus {z-index:1;}
+    .slang-resource-tab-page .col-auto > label {display:inline;}
+    .slang-resource-tab-page select.form-control {width:auto;max-width:100%;}
     .slang-resource-tab-page > .form-row:first-of-type {margin-top:0;}
     .slang-resource-tab-page .form-row {margin-bottom:0.25rem;}
     .slang-resource-tab-page .form-row label {margin-bottom:0.15rem;}
@@ -32,8 +36,9 @@
     .slang-resource-tab-page .form-row .col-title-10{width:10rem;}
     .slang-resource-tab-page .form-row .col-title-11{width:11rem;}
     .slang-resource-tab-page .form-row .col-auto {padding-left:0;}
-    .slang-resource-tab-page .warning + [data-tooltip].fa-question-circle {margin:0.3rem 0.5rem 0;}
-    .tab-row .slang-lang-badge, .tab-pane .slang-lang-badge{display:inline-block;background-color:#0057b8!important;color:#ffd700!important;border-radius:0;padding:0.25rem;font-size:83%;line-height:1;text-transform:uppercase;vertical-align:baseline;}
+    .slang-resource-tab-page .slang-help {white-space:nowrap;}
+    .slang-resource-tab-page .slang-help > [data-tooltip] {margin-right:0.5rem;}
+    .tab-row .slang-lang-badge, .tab-pane .slang-lang-badge{display:inline-block;background-color:#0057b8!important;color:#ffd700!important;border-radius:0;margin-left:2px;padding:0.25rem calc(0.25rem - 1px);font-size:83%;line-height:1;text-transform:uppercase;vertical-align:baseline;}
     .slang-resource-tab-page .slang-resource-input {min-width:0;flex:1 1 auto;}
     .slang-resource-tab-page .evo-ui-btn {display:inline-flex;align-items:center;justify-content:center;min-height:32px;padding:0 0.75rem;border:1px solid #d3d3d3;border-radius:0;background:#fff;color:#555;line-height:1;box-shadow:none;cursor:pointer;}
     .slang-resource-tab-page .evo-ui-btn:hover, .slang-resource-tab-page .evo-ui-btn:focus {border-color:#80bdff;color:#007bff;outline:0;box-shadow:0 0 0 0.2rem rgba(0,123,255,0.15);}

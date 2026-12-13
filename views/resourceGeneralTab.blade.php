@@ -4,7 +4,7 @@
     @php($isDefaultLang = $lang == sLang::langDefault())
     <!-- General {{$lang}} -->
     <div class="tab-page slang-resource-tab-page" id="tabGeneral_{{$lang}}">
-        <h2 class="tab">@lang('global.settings_general') <span class="badge bg-seigerit slang-lang-badge">{{$lang}}</span></h2>
+        <h2 class="tab">@lang('global.settings_general')<span class="badge bg-seigerit slang-lang-badge">{{$lang}}</span></h2>
         <script>tpSettings.addTabPage(document.getElementById("tabGeneral_{{$lang}}"));</script>
         <div class="row form-row">
             <div class="row-col col-lg-12 col-12">
